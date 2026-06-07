@@ -1,0 +1,24 @@
+{
+  "name": "beresearch",
+  "description": "Research tools plugin for academic literature review — ค้นหา วิเคราะห์ สังเคราะห์ และเขียนบทวรรณกรรมปริทัศน์ด้วย AI (systematic, scoping, rapid review)",
+  "author": {
+    "name": "cytronboyz-eng",
+    "email": "cytronboyz@gmail.com",
+    "url": "https://github.com/cytronboyz-eng/beresearch"
+  },
+  "homepage": "https://github.com/cytronboyz-eng/beresearch",
+  "repository": "https://github.com/cytronboyz-eng/beresearch",
+  "license": "MIT",
+  "version": "1.0.0",
+  "keywords": [
+    "literature-review",
+    "systematic-review",
+    "scoping-review",
+    "research",
+    "academic",
+    "thai",
+    "pubmed",
+    "scopus",
+    "prisma"
+  ]
+}

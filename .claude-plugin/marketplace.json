@@ -1,0 +1,36 @@
+{
+  "name": "beresearch",
+  "owner": {
+    "name": "cytronboyz-eng",
+    "email": "cytronboyz@gmail.com"
+  },
+  "metadata": {
+    "description": "Research tools plugin for academic literature review — 5 agents, 7 commands, 3 methodology skills",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "beresearch",
+      "source": "./",
+      "description": "Claude Code plugin สำหรับการทบทวนวรรณกรรมงานวิจัย ครอบคลุม 6 phases: ค้นหา คัดกรอง สกัดข้อมูล สังเคราะห์ เขียน และจัด citations",
+      "version": "1.0.0",
+      "author": {
+        "name": "cytronboyz-eng"
+      },
+      "category": "research",
+      "keywords": [
+        "literature-review",
+        "systematic-review",
+        "scoping-review",
+        "rapid-review",
+        "research",
+        "academic",
+        "thai",
+        "pubmed",
+        "scopus",
+        "prisma"
+      ],
+      "strict": false
+    }
+  ]
+}
